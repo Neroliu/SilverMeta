@@ -1,0 +1,28 @@
+{
+  "bilibili_opus": [
+    {
+      "provider_dir": "JMWB",
+      "provider_name": "叫我棉被",
+      "mid": 6014992,
+      "enabled": true,
+      "max_pages": 3,
+      "required_keywords": ["白银之城"],
+      "exclude_keywords": ["抽奖", "返图", "装扮", "礼盒", "收藏集"],
+      "min_width": 600,
+      "min_height": 400
+    },
+    {
+      "provider_dir": "MengXuan",
+      "provider_name": "梦轩dada",
+      "mid": 27500557,
+      "enabled": true,
+      "max_pages": 3,
+      "required_keywords": ["白银之城"],
+      "exclude_keywords": ["抽奖", "返图", "礼盒", "假号", "小号"],
+      "min_width": 600,
+      "min_height": 400
+    }
+  ],
+  "direct_urls": [],
+  "manual_locks": []
+}
