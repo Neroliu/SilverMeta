@@ -1,0 +1,31 @@
+name: Sync to CNB Mirror
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+jobs:
+  sync-cnb:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Validate metadata and guide filenames
+        run: python3 scripts/validate_meta.py
+
+      - name: Push mirror to CNB
+        env:
+          CNB_REPO_URL: ${{ secrets.CNB_REPO_URL }}
+          CNB_TOKEN: ${{ secrets.CNB_TOKEN }}
+        run: |
+          if [ -z "$CNB_REPO_URL" ] || [ -z "$CNB_TOKEN" ]; then
+            echo "CNB_REPO_URL or CNB_TOKEN secret is not configured; skipping CNB mirror push."
+            exit 0
+          fi
+          CLEAN_URL="${CNB_REPO_URL#https://}"
+          git push --force "https://cnb:${CNB_TOKEN}@${CLEAN_URL}" HEAD:refs/heads/main

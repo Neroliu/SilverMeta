@@ -1,0 +1,169 @@
+{
+  "detective": {
+    "name": "侦探",
+    "aliases": [
+      "侦探",
+      "主角",
+      "雾宁",
+      "海基",
+      "男主",
+      "女主",
+      "Detective",
+      "Munin",
+      "Hugin"
+    ]
+  },
+  "cinderella": {
+    "name": "厄什栗",
+    "aliases": [
+      "厄什栗",
+      "灰姑娘",
+      "辛德瑞拉",
+      "Cinderella",
+      "Ashley"
+    ]
+  },
+  "gratia": {
+    "name": "库拉蒂",
+    "aliases": [
+      "库拉蒂",
+      "兔子骑士",
+      "格拉蒂亚",
+      "Gratia"
+    ]
+  },
+  "rex": {
+    "name": "雷可司",
+    "aliases": [
+      "雷可司",
+      "雷克斯",
+      "Rex"
+    ]
+  },
+  "morgane": {
+    "name": "摩戈",
+    "aliases": [
+      "摩戈",
+      "摩根",
+      "Morgane"
+    ]
+  },
+  "tinsley": {
+    "name": "汀思黎",
+    "aliases": [
+      "汀思黎",
+      "廷斯利",
+      "Tinsley"
+    ]
+  },
+  "cynthia_ii": {
+    "name": "馨西亚二世",
+    "aliases": [
+      "馨西亚二世",
+      "馨西亚二式",
+      "辛西亚二世",
+      "馨西亚",
+      "辛西亚",
+      "Cynthia II",
+      "Cynthia"
+    ]
+  },
+  "red_rose": {
+    "name": "红蔷薇",
+    "aliases": [
+      "红蔷薇",
+      "Red Rose"
+    ]
+  },
+  "alf": {
+    "name": "阿芙",
+    "aliases": [
+      "阿芙",
+      "阿尔夫",
+      "女仆",
+      "Alf"
+    ]
+  },
+  "argos": {
+    "name": "尔阁",
+    "aliases": [
+      "尔阁",
+      "酒保",
+      "阿尔戈斯",
+      "Argos"
+    ]
+  },
+  "cordelia": {
+    "name": "考狄莱",
+    "aliases": [
+      "考狄莱",
+      "考狄萊",
+      "考狄莱拉",
+      "科迪莉亚",
+      "坏学生",
+      "Cordelia"
+    ]
+  },
+  "firtho": {
+    "name": "法索",
+    "aliases": [
+      "法索",
+      "医生",
+      "菲尔索",
+      "Firtho"
+    ]
+  },
+  "lorin": {
+    "name": "劳伦",
+    "aliases": [
+      "劳伦",
+      "罗琳",
+      "Lorin"
+    ]
+  },
+  "bentham": {
+    "name": "边沁",
+    "aliases": [
+      "边沁",
+      "Bentham"
+    ]
+  },
+  "guke": {
+    "name": "古科",
+    "aliases": [
+      "古科"
+    ]
+  },
+  "feisi": {
+    "name": "菲斯",
+    "aliases": [
+      "菲斯"
+    ]
+  },
+  "grimm": {
+    "name": "格林",
+    "aliases": [
+      "格林",
+      "Grimm"
+    ]
+  },
+  "gedeng": {
+    "name": "咯噔队长",
+    "aliases": [
+      "咯噔队长",
+      "咯噔"
+    ]
+  },
+  "suoshan": {
+    "name": "梭闪",
+    "aliases": [
+      "梭闪"
+    ]
+  },
+  "lanshe": {
+    "name": "蓝舌",
+    "aliases": [
+      "蓝舌"
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "providers": [
+    {
+      "dir": "JMWB",
+      "name": "叫我棉被",
+      "aliases": ["棉被"],
+      "homepage": "https://space.bilibili.com/",
+      "priority": 10
+    },
+    {
+      "dir": "MengXuan",
+      "name": "梦轩dada",
+      "aliases": ["梦轩"],
+      "homepage": "https://space.bilibili.com/",
+      "priority": 20
+    }
+  ],
+  "special_guides": {
+    "强度榜": ["强度榜", "节奏榜", "排行", "排行榜", "tier", "dps榜"],
+    "开荒攻略": ["开荒", "开荒攻略", "新手", "新手攻略", "入坑"],
+    "配队榜": ["配队榜", "配队推荐", "阵容", "阵容推荐"]
+  }
+}
