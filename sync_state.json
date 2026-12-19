@@ -1,4 +1,15 @@
 {
+  "processed_videos": {
+    "JMWB:BV1M8CmzgEPQ": {
+      "bvid": "BV1M8CmzgEPQ",
+      "title": "【白银之城】厄什栗攻略！火队T0大C 开荒战神灰姑娘 养成/配队/技能详解",
+      "target": "厄什栗",
+      "files": [
+        "厄什栗.jpg"
+      ],
+      "updated_at": "2026-12-19T12:19:26.687459+00:00"
+    }
+  },
   "processed_opus": {},
   "direct_hashes": {}
 }

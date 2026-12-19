@@ -1,11 +1,42 @@
 {
+  "bilibili_video_comments": [
+    {
+      "provider_dir": "JMWB",
+      "provider_name": "叫我棉被",
+      "mid": 6014992,
+      "season_id": 9799791,
+      "enabled": true,
+      "search_keyword": "白银之城",
+      "max_pages": 2,
+      "required_keywords": ["白银之城"],
+      "exclude_keywords": ["前瞻", "首曝", "PV", "一测", "二测", "首测", "抽奖", "返图", "全地图", "全收集", "宝箱"],
+      "comment_keywords": ["一图流", "攻略图", "养成图", "配队图", "配装图", "强度榜", "节奏榜"],
+      "min_width": 600,
+      "min_height": 800,
+      "min_aspect_ratio": 1.2
+    },
+    {
+      "provider_dir": "MengXuan",
+      "provider_name": "梦轩dada",
+      "mid": 27500557,
+      "enabled": true,
+      "search_keyword": "白银之城",
+      "max_pages": 2,
+      "required_keywords": ["白银之城"],
+      "exclude_keywords": ["前瞻", "首曝", "PV", "一测", "二测", "首测", "线下试玩", "抽奖", "返图", "鉴赏", "材料收集", "速刷路线"],
+      "comment_keywords": ["一图流", "攻略图", "养成图", "配队图", "配装图", "强度榜", "节奏榜"],
+      "min_width": 600,
+      "min_height": 800,
+      "min_aspect_ratio": 1.2
+    }
+  ],
   "bilibili_opus": [
     {
       "provider_dir": "JMWB",
       "provider_name": "叫我棉被",
       "mid": 6014992,
       "enabled": true,
-      "max_pages": 3,
+      "max_pages": 2,
       "required_keywords": ["白银之城"],
       "exclude_keywords": ["抽奖", "返图", "装扮", "礼盒", "收藏集"],
       "min_width": 600,
@@ -16,7 +47,7 @@
       "provider_name": "梦轩dada",
       "mid": 27500557,
       "enabled": true,
-      "max_pages": 3,
+      "max_pages": 2,
       "required_keywords": ["白银之城"],
       "exclude_keywords": ["抽奖", "返图", "礼盒", "假号", "小号"],
       "min_width": 600,

@@ -33,8 +33,9 @@ SilverMeta/
 
 仓库内置 `.github/workflows/daily-sync-guides.yml`，每天北京时间 **06:00** 自动运行（也可在 GitHub Actions 页面点击 **Run workflow** 手动触发，支持 `dry_run` 演练）：
 
-1. **`bilibili_opus` 来源**：扫描 `sources.json` 中启用的 B 站 UP 主图文动态/专栏（默认配置 `叫我棉被` 与 `梦轩dada`），筛选含「白银之城」关键词的新图文，自动将别名（如 `灰姑娘`）映射为国服标准名（如 `厄什栗`）或专题名（如 `强度榜`），转换为 JPG 并落盘至对应提供方目录。
-2. **`direct_urls` 来源**：可在 `sources.json` 中登记固定图片直链（例如网盘直链或自托管图床），按 SHA-256 自动比对增量更新：
+1. **`bilibili_video_comments` 来源（主力）**：扫描 `sources.json` 中启用的 B 站 UP 主攻略视频（默认配置 `叫我棉被` 与 `梦轩dada`），筛选含「白银之城」关键词的攻略视频，自动提取 **UP 主置顶评论附图（含楼中楼补图）** 与 UP 主热评附图，将别名（如 `灰姑娘`）映射为国服标准名（如 `厄什栗`）或专题名（如 `强度榜`），统一转 JPG 落盘。
+2. **`bilibili_opus` 来源（补充）**：同步扫描同 UP 主的图文动态与专栏，防止漏掉纯图文攻略。
+3. **`direct_urls` 来源（兜底）**：可在 `sources.json` 中登记固定图片直链（例如网盘直链或自托管图床），按 SHA-256 自动比对增量更新：
    ```json
    "direct_urls": [
      {
