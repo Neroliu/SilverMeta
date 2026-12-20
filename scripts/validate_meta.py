@@ -12,6 +12,7 @@ ROOT = Path(__file__).resolve().parent.parent
 CHAR_META_PATH = ROOT / "char_meta.json"
 GUIDE_META_PATH = ROOT / "guide_meta.json"
 GUIDE_DIR = ROOT / "guide"
+AVATAR_DIR = ROOT / "char" / "avatar"
 IMAGE_EXTS = {".jpg", ".jpeg", ".png", ".webp"}
 
 
@@ -55,6 +56,18 @@ def main() -> int:
                     errors.append(
                         f"攻略图命名未命中任何标准角色名或专题名: {file.relative_to(ROOT)} (解析名={stem})"
                     )
+
+    if AVATAR_DIR.is_dir():
+        for file in sorted(AVATAR_DIR.iterdir()):
+            if not file.is_file() or file.name.startswith("."):
+                continue
+            if file.suffix.lower() not in IMAGE_EXTS:
+                warnings.append(f"忽略非图片头像文件: {file.relative_to(ROOT)}")
+                continue
+            if file.stem not in canonical_names:
+                errors.append(
+                    f"角色头像命名未命中任何标准角色名: {file.relative_to(ROOT)} (解析名={file.stem})"
+                )
 
     for w in warnings:
         print(f"[WARN] {w}")

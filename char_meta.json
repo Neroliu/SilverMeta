@@ -11,7 +11,9 @@
       "Detective",
       "Munin",
       "Hugin"
-    ]
+    ],
+    "official_id": 1,
+    "official_name": "侦探"
   },
   "cinderella": {
     "name": "厄什栗",
@@ -21,7 +23,9 @@
       "辛德瑞拉",
       "Cinderella",
       "Ashley"
-    ]
+    ],
+    "official_id": 5,
+    "official_name": "厄什栗"
   },
   "gratia": {
     "name": "库拉蒂",
@@ -29,32 +33,44 @@
       "库拉蒂",
       "兔子骑士",
       "格拉蒂亚",
-      "Gratia"
-    ]
+      "Gratia",
+      "库拉蒂·骑士"
+    ],
+    "official_id": 10,
+    "official_name": "库拉蒂·骑士"
   },
   "rex": {
     "name": "雷可司",
     "aliases": [
       "雷可司",
       "雷克斯",
-      "Rex"
-    ]
+      "Rex",
+      "雷可司·督察"
+    ],
+    "official_id": 11,
+    "official_name": "雷可司·督察"
   },
   "morgane": {
     "name": "摩戈",
     "aliases": [
       "摩戈",
       "摩根",
-      "Morgane"
-    ]
+      "Morgane",
+      "摩戈·守墓人"
+    ],
+    "official_id": 16,
+    "official_name": "摩戈·守墓人"
   },
   "tinsley": {
     "name": "汀思黎",
     "aliases": [
       "汀思黎",
       "廷斯利",
-      "Tinsley"
-    ]
+      "Tinsley",
+      "汀思黎·优等生"
+    ],
+    "official_id": 21,
+    "official_name": "汀思黎·优等生"
   },
   "cynthia_ii": {
     "name": "馨西亚二世",
@@ -66,14 +82,19 @@
       "辛西亚",
       "Cynthia II",
       "Cynthia"
-    ]
+    ],
+    "official_id": 6,
+    "official_name": "馨西亚"
   },
   "red_rose": {
     "name": "红蔷薇",
     "aliases": [
       "红蔷薇",
-      "Red Rose"
-    ]
+      "Red Rose",
+      "红蔷薇·舞者"
+    ],
+    "official_id": 9,
+    "official_name": "红蔷薇·舞者"
   },
   "alf": {
     "name": "阿芙",
@@ -82,7 +103,9 @@
       "阿尔夫",
       "女仆",
       "Alf"
-    ]
+    ],
+    "official_id": 3,
+    "official_name": "阿芙"
   },
   "argos": {
     "name": "尔阁",
@@ -91,7 +114,9 @@
       "酒保",
       "阿尔戈斯",
       "Argos"
-    ]
+    ],
+    "official_id": 4,
+    "official_name": "尔阁"
   },
   "cordelia": {
     "name": "考狄莱",
@@ -101,8 +126,11 @@
       "考狄莱拉",
       "科迪莉亚",
       "坏学生",
-      "Cordelia"
-    ]
+      "Cordelia",
+      "考狄莱·坏学生"
+    ],
+    "official_id": 17,
+    "official_name": "考狄莱·坏学生"
   },
   "firtho": {
     "name": "法索",
@@ -111,7 +139,9 @@
       "医生",
       "菲尔索",
       "Firtho"
-    ]
+    ],
+    "official_id": 7,
+    "official_name": "法索"
   },
   "lorin": {
     "name": "劳伦",
@@ -119,51 +149,83 @@
       "劳伦",
       "罗琳",
       "Lorin"
-    ]
+    ],
+    "official_id": 8,
+    "official_name": "劳伦"
   },
   "bentham": {
     "name": "边沁",
     "aliases": [
       "边沁",
-      "Bentham"
-    ]
+      "Bentham",
+      "边沁·秘书"
+    ],
+    "official_id": 12,
+    "official_name": "边沁·秘书"
   },
   "guke": {
     "name": "古科",
     "aliases": [
-      "古科"
-    ]
+      "古科",
+      "古科·学徒"
+    ],
+    "official_id": 15,
+    "official_name": "古科·学徒"
   },
   "feisi": {
     "name": "菲斯",
     "aliases": [
-      "菲斯"
-    ]
+      "菲斯",
+      "菲斯·招待"
+    ],
+    "official_id": 19,
+    "official_name": "菲斯·招待"
   },
   "grimm": {
     "name": "格林",
     "aliases": [
       "格林",
-      "Grimm"
-    ]
+      "Grimm",
+      "格林·记者"
+    ],
+    "official_id": 13,
+    "official_name": "格林·记者"
   },
   "gedeng": {
     "name": "咯噔队长",
     "aliases": [
       "咯噔队长",
-      "咯噔"
-    ]
+      "咯噔",
+      "咯噔队长·维修工"
+    ],
+    "official_id": 14,
+    "official_name": "咯噔队长·维修工"
   },
   "suoshan": {
     "name": "梭闪",
     "aliases": [
-      "梭闪"
-    ]
+      "梭闪",
+      "梭闪·信使"
+    ],
+    "official_id": 18,
+    "official_name": "梭闪·信使"
   },
   "lanshe": {
     "name": "蓝舌",
     "aliases": [
-      "蓝舌"
-    ]
+      "蓝舌",
+      "蓝舌·军师"
+    ],
+    "official_id": 20,
+    "official_name": "蓝舌·军师"
+  },
+  "official_22": {
+    "name": "绊生",
+    "aliases": [
+      "绊生",
+      "绊生·清道夫"
+    ],
+    "official_id": 22,
+    "official_name": "绊生·清道夫"
   }
 }
