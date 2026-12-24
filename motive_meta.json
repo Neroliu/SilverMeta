@@ -1,0 +1,854 @@
+{
+  "the_doppelganger_mystery": {
+    "id": 12051001,
+    "name": "镜中你我之谜",
+    "aliases": [
+      "镜中你我之谜",
+      "镜中你我",
+      "鏡中你我之謎",
+      "The Doppelganger Mystery"
+    ],
+    "rarity": 5,
+    "identity": "英雄"
+  },
+  "the_ordinance_mystery": {
+    "id": 12051002,
+    "name": "秩序与罚之谜",
+    "aliases": [
+      "秩序与罚之谜",
+      "秩序与罚",
+      "秩序與罰之謎",
+      "The Ordinance Mystery"
+    ],
+    "rarity": 5,
+    "identity": "英雄"
+  },
+  "the_peter_pan_mystery": {
+    "id": 12051003,
+    "name": "小飞侠之谜",
+    "aliases": [
+      "小飞侠之谜",
+      "小飞侠",
+      "小飛俠之謎",
+      "The Peter Pan Mystery"
+    ],
+    "rarity": 5,
+    "identity": "英雄"
+  },
+  "the_chivalry_mystery": {
+    "id": 12052001,
+    "name": "骑士精神之谜",
+    "aliases": [
+      "骑士精神之谜",
+      "骑士精神",
+      "騎士精神之謎",
+      "The Chivalry Mystery"
+    ],
+    "rarity": 5,
+    "identity": "护卫"
+  },
+  "the_cinderella_mystery": {
+    "id": 12052002,
+    "name": "灰姑娘之谜",
+    "aliases": [
+      "灰姑娘之谜",
+      "灰姑娘",
+      "灰姑娘之謎",
+      "The Cinderella Mystery"
+    ],
+    "rarity": 5,
+    "identity": "护卫"
+  },
+  "the_burning_stone_mystery": {
+    "id": 12053001,
+    "name": "石中流火之谜",
+    "aliases": [
+      "石中流火之谜",
+      "石中流火",
+      "石中流火之謎",
+      "The Burning Stone Mystery"
+    ],
+    "rarity": 5,
+    "identity": "凶手"
+  },
+  "the_little_red_riding_hood_mystery": {
+    "id": 12053002,
+    "name": "小红帽之谜",
+    "aliases": [
+      "小红帽之谜",
+      "小红帽",
+      "小紅帽之謎",
+      "The Little Red Riding Hood Mystery"
+    ],
+    "rarity": 5,
+    "identity": "凶手"
+  },
+  "the_unrecognised_gear_mystery": {
+    "id": 12053003,
+    "name": "隐秘齿轮之谜",
+    "aliases": [
+      "隐秘齿轮之谜",
+      "隐秘齿轮",
+      "隱密齒輪之謎",
+      "The Unrecognised Gear Mystery"
+    ],
+    "rarity": 5,
+    "identity": "护卫"
+  },
+  "the_little_mermaid_mystery": {
+    "id": 12054001,
+    "name": "小美人鱼之谜",
+    "aliases": [
+      "小美人鱼之谜",
+      "小美人鱼",
+      "小美人魚之謎",
+      "The Little Mermaid Mystery"
+    ],
+    "rarity": 5,
+    "identity": "亡者"
+  },
+  "the_bloodbath_mystery": {
+    "id": 12055001,
+    "name": "血洗礼之谜",
+    "aliases": [
+      "血洗礼之谜",
+      "血洗礼",
+      "血洗禮之謎",
+      "The Bloodbath Mystery"
+    ],
+    "rarity": 5,
+    "identity": "救星"
+  },
+  "the_love_and_death_mystery": {
+    "id": 12055002,
+    "name": "爱与死之谜",
+    "aliases": [
+      "爱与死之谜",
+      "爱与死",
+      "愛與死之謎",
+      "The Love and Death Mystery"
+    ],
+    "rarity": 5,
+    "identity": "亡者"
+  },
+  "the_snow_white_mystery": {
+    "id": 12055003,
+    "name": "白雪公主之谜",
+    "aliases": [
+      "白雪公主之谜",
+      "白雪公主",
+      "白雪公主之謎",
+      "The Snow White Mystery"
+    ],
+    "rarity": 5,
+    "identity": "救星"
+  },
+  "the_daydream_mystery": {
+    "id": 12056001,
+    "name": "午间梦之谜",
+    "aliases": [
+      "午间梦之谜",
+      "午间梦",
+      "午間夢之謎",
+      "The Daydream Mystery"
+    ],
+    "rarity": 5,
+    "identity": "证人"
+  },
+  "the_sleeping_beauty_mystery": {
+    "id": 12056002,
+    "name": "睡美人之谜",
+    "aliases": [
+      "睡美人之谜",
+      "睡美人",
+      "睡美人之謎",
+      "The Sleeping Beauty Mystery"
+    ],
+    "rarity": 5,
+    "identity": "证人"
+  },
+  "the_curiosity_mystery": {
+    "id": 12041001,
+    "name": "求知欲之谜",
+    "aliases": [
+      "求知欲之谜",
+      "求知欲",
+      "求知欲之謎",
+      "The Curiosity Mystery"
+    ],
+    "rarity": 4,
+    "identity": "英雄"
+  },
+  "the_lucidity_mystery": {
+    "id": 12041002,
+    "name": "洞若观火之谜",
+    "aliases": [
+      "洞若观火之谜",
+      "洞若观火",
+      "洞若觀火之謎",
+      "The Lucidity Mystery"
+    ],
+    "rarity": 4,
+    "identity": "英雄"
+  },
+  "the_stolen_silver_mystery": {
+    "id": 12041005,
+    "name": "白银失窃之谜",
+    "aliases": [
+      "白银失窃之谜",
+      "白银失窃",
+      "白銀失竊之謎",
+      "The Stolen Silver Mystery"
+    ],
+    "rarity": 4,
+    "identity": "英雄"
+  },
+  "the_hunted_hunter_mystery": {
+    "id": 12041007,
+    "name": "围猎者之谜",
+    "aliases": [
+      "围猎者之谜",
+      "围猎者",
+      "圍獵者之謎",
+      "The Hunted Hunter Mystery"
+    ],
+    "rarity": 4,
+    "identity": "英雄"
+  },
+  "the_withering_violets_mystery": {
+    "id": 12041008,
+    "name": "堇花凋零之谜",
+    "aliases": [
+      "堇花凋零之谜",
+      "堇花凋零",
+      "堇花凋零之謎",
+      "The Withering Violets Mystery"
+    ],
+    "rarity": 4,
+    "identity": "英雄"
+  },
+  "the_hatching_fledgling_mystery": {
+    "id": 12041009,
+    "name": "雏鸟破壳之谜",
+    "aliases": [
+      "雏鸟破壳之谜",
+      "雏鸟破壳",
+      "雛鳥破殼之謎",
+      "The Hatching Fledgling Mystery"
+    ],
+    "rarity": 4,
+    "identity": "英雄"
+  },
+  "the_heart_rate_mystery": {
+    "id": 12042001,
+    "name": "心跳率之谜",
+    "aliases": [
+      "心跳率之谜",
+      "心跳率",
+      "心跳率之謎",
+      "The Heart Rate Mystery"
+    ],
+    "rarity": 4,
+    "identity": "护卫"
+  },
+  "the_formalism_mystery": {
+    "id": 12042002,
+    "name": "形式主义之谜",
+    "aliases": [
+      "形式主义之谜",
+      "形式主义",
+      "形式主義之謎",
+      "The Formalism Mystery"
+    ],
+    "rarity": 4,
+    "identity": "护卫"
+  },
+  "the_wild_ones_mystery": {
+    "id": 12042003,
+    "name": "野家族之谜",
+    "aliases": [
+      "野家族之谜",
+      "野家族",
+      "野家族之謎",
+      "The Wild Ones Mystery"
+    ],
+    "rarity": 4,
+    "identity": "护卫"
+  },
+  "the_resurrection_mystery": {
+    "id": 12042004,
+    "name": "死体苏生之谜",
+    "aliases": [
+      "死体苏生之谜",
+      "死体苏生",
+      "死體甦生之謎",
+      "The Resurrection Mystery"
+    ],
+    "rarity": 4,
+    "identity": "护卫"
+  },
+  "the_silent_rain_mystery": {
+    "id": 12042005,
+    "name": "无声雨之谜",
+    "aliases": [
+      "无声雨之谜",
+      "无声雨",
+      "無聲雨之謎",
+      "The Silent Rain Mystery"
+    ],
+    "rarity": 4,
+    "identity": "护卫"
+  },
+  "the_entwined_fates_mystery": {
+    "id": 12042006,
+    "name": "生死相依之谜",
+    "aliases": [
+      "生死相依之谜",
+      "生死相依",
+      "生死相依之謎",
+      "The Entwined Fates Mystery"
+    ],
+    "rarity": 4,
+    "identity": "护卫"
+  },
+  "the_remembered_figure_mystery": {
+    "id": 12042008,
+    "name": "昔日身影之谜",
+    "aliases": [
+      "昔日身影之谜",
+      "昔日身影",
+      "昔日身影之謎",
+      "The Remembered Figure Mystery"
+    ],
+    "rarity": 4,
+    "identity": "护卫"
+  },
+  "the_conjuring_mystery": {
+    "id": 12042009,
+    "name": "死者降灵之谜",
+    "aliases": [
+      "死者降灵之谜",
+      "死者降灵",
+      "死者降靈之謎",
+      "The Conjuring Mystery"
+    ],
+    "rarity": 4,
+    "identity": "护卫"
+  },
+  "the_office_mystery": {
+    "id": 12043001,
+    "name": "办公室之谜",
+    "aliases": [
+      "办公室之谜",
+      "办公室",
+      "辦公室之謎",
+      "The Office Mystery"
+    ],
+    "rarity": 4,
+    "identity": "凶手"
+  },
+  "the_mechanical_creations_mystery": {
+    "id": 12043002,
+    "name": "机械造物之谜",
+    "aliases": [
+      "机械造物之谜",
+      "机械造物",
+      "機械造物之謎",
+      "The Mechanical Creations Mystery"
+    ],
+    "rarity": 4,
+    "identity": "凶手"
+  },
+  "the_undying_flesh_mystery": {
+    "id": 12043003,
+    "name": "不朽皮囊之谜",
+    "aliases": [
+      "不朽皮囊之谜",
+      "不朽皮囊",
+      "不朽皮囊之謎",
+      "The Undying Flesh Mystery"
+    ],
+    "rarity": 4,
+    "identity": "凶手"
+  },
+  "the_toiling_bees_mystery": {
+    "id": 12043004,
+    "name": "劳作群蜂之谜",
+    "aliases": [
+      "劳作群蜂之谜",
+      "劳作群蜂",
+      "勞作群蜂之謎",
+      "The Toiling Bees Mystery"
+    ],
+    "rarity": 4,
+    "identity": "凶手"
+  },
+  "the_scaled_sojourner_mystery": {
+    "id": 12043005,
+    "name": "异鳞漂泊之谜",
+    "aliases": [
+      "异鳞漂泊之谜",
+      "异鳞漂泊",
+      "異鱗漂泊之謎",
+      "The Scaled Sojourner Mystery"
+    ],
+    "rarity": 4,
+    "identity": "凶手"
+  },
+  "the_buried_coffin_mystery": {
+    "id": 12043007,
+    "name": "地下棺椁之谜",
+    "aliases": [
+      "地下棺椁之谜",
+      "地下棺椁",
+      "地下棺槨之謎",
+      "The Buried Coffin Mystery"
+    ],
+    "rarity": 4,
+    "identity": "凶手"
+  },
+  "the_prosperity_mystery": {
+    "id": 12044001,
+    "name": "繁盛辉光之谜",
+    "aliases": [
+      "繁盛辉光之谜",
+      "繁盛辉光",
+      "繁盛輝光之謎",
+      "The Prosperity Mystery"
+    ],
+    "rarity": 4,
+    "identity": "亡者"
+  },
+  "the_adolescence_mystery": {
+    "id": 12044002,
+    "name": "青春期之谜",
+    "aliases": [
+      "青春期之谜",
+      "青春期",
+      "青春期之謎",
+      "The Adolescence Mystery"
+    ],
+    "rarity": 4,
+    "identity": "亡者"
+  },
+  "the_bygone_saint_mystery": {
+    "id": 12044003,
+    "name": "旧日圣人之谜",
+    "aliases": [
+      "旧日圣人之谜",
+      "旧日圣人",
+      "舊日聖人之謎",
+      "The Bygone Saint Mystery"
+    ],
+    "rarity": 4,
+    "identity": "亡者"
+  },
+  "the_wingbeats_among_towers_mystery": {
+    "id": 12044005,
+    "name": "塔间振翅之谜",
+    "aliases": [
+      "塔间振翅之谜",
+      "塔间振翅",
+      "塔間振翅之謎",
+      "The Wingbeats Among Towers Mystery"
+    ],
+    "rarity": 4,
+    "identity": "亡者"
+  },
+  "the_rite_of_awakening_mystery": {
+    "id": 12044006,
+    "name": "新生庆典之谜",
+    "aliases": [
+      "新生庆典之谜",
+      "新生庆典",
+      "新生慶典之謎",
+      "The Rite of Awakening Mystery"
+    ],
+    "rarity": 4,
+    "identity": "亡者"
+  },
+  "the_burned_to_cinders_mystery": {
+    "id": 12044008,
+    "name": "焚尽灰姑娘之谜",
+    "aliases": [
+      "焚尽灰姑娘之谜",
+      "焚尽灰姑娘",
+      "焚盡灰姑娘之謎",
+      "The Burned to Cinders Mystery"
+    ],
+    "rarity": 4,
+    "identity": "凶手"
+  },
+  "the_ivory_tower_mystery": {
+    "id": 12045001,
+    "name": "象牙塔之谜",
+    "aliases": [
+      "象牙塔之谜",
+      "象牙塔",
+      "象牙塔之謎",
+      "The Ivory Tower Mystery"
+    ],
+    "rarity": 4,
+    "identity": "救星"
+  },
+  "the_would_be_adult_mystery": {
+    "id": 12045002,
+    "name": "小大人之谜",
+    "aliases": [
+      "小大人之谜",
+      "小大人",
+      "小大人之謎",
+      "The Would-Be Adult Mystery"
+    ],
+    "rarity": 4,
+    "identity": "救星"
+  },
+  "the_fine_stitches_mystery": {
+    "id": 12045003,
+    "name": "细针脚之谜",
+    "aliases": [
+      "细针脚之谜",
+      "细针脚",
+      "細針腳之謎",
+      "The Fine Stitches Mystery"
+    ],
+    "rarity": 4,
+    "identity": "救星"
+  },
+  "the_empty_armour_mystery": {
+    "id": 12045004,
+    "name": "空铠甲之谜",
+    "aliases": [
+      "空铠甲之谜",
+      "空铠甲",
+      "空鎧甲之謎",
+      "The Empty Armour Mystery"
+    ],
+    "rarity": 4,
+    "identity": "救星"
+  },
+  "the_mind_palace_mystery": {
+    "id": 12045005,
+    "name": "思维宫殿之谜",
+    "aliases": [
+      "思维宫殿之谜",
+      "思维宫殿",
+      "思維宮殿之謎",
+      "The Mind Palace Mystery"
+    ],
+    "rarity": 4,
+    "identity": "救星"
+  },
+  "the_primordial_mother_mystery": {
+    "id": 12045006,
+    "name": "始圣母之谜",
+    "aliases": [
+      "始圣母之谜",
+      "始圣母",
+      "始聖母之謎",
+      "The Primordial Mother Mystery"
+    ],
+    "rarity": 4,
+    "identity": "救星"
+  },
+  "the_evermore_mystery": {
+    "id": 12045007,
+    "name": "永恒号之谜",
+    "aliases": [
+      "永恒号之谜",
+      "永恒号",
+      "永恆號之謎",
+      "The Evermore Mystery"
+    ],
+    "rarity": 4,
+    "identity": "救星"
+  },
+  "the_duplicity_mystery": {
+    "id": 12046001,
+    "name": "假真心之谜",
+    "aliases": [
+      "假真心之谜",
+      "假真心",
+      "假真心之謎",
+      "The Duplicity Mystery"
+    ],
+    "rarity": 4,
+    "identity": "证人"
+  },
+  "the_flashbulb_mystery": {
+    "id": 12046002,
+    "name": "闪光灯之谜",
+    "aliases": [
+      "闪光灯之谜",
+      "闪光灯",
+      "閃光燈之謎",
+      "The Flashbulb Mystery"
+    ],
+    "rarity": 4,
+    "identity": "证人"
+  },
+  "the_festival_drinks_mystery": {
+    "id": 12046003,
+    "name": "庆典冷饮之谜",
+    "aliases": [
+      "庆典冷饮之谜",
+      "庆典冷饮",
+      "慶典冷飲之謎",
+      "The Festival Drinks Mystery"
+    ],
+    "rarity": 4,
+    "identity": "证人"
+  },
+  "the_clever_tricks_mystery": {
+    "id": 12046004,
+    "name": "小聪明之谜",
+    "aliases": [
+      "小聪明之谜",
+      "小聪明",
+      "小聰明之謎",
+      "The Clever Tricks Mystery"
+    ],
+    "rarity": 4,
+    "identity": "护卫"
+  },
+  "the_soulless_mystery": {
+    "id": 12046005,
+    "name": "无魂者之谜",
+    "aliases": [
+      "无魂者之谜",
+      "无魂者",
+      "無魂者之謎",
+      "The Soulless Mystery"
+    ],
+    "rarity": 4,
+    "identity": "证人"
+  },
+  "the_hunting_eye_mystery": {
+    "id": 12046008,
+    "name": "狩猎眼之谜",
+    "aliases": [
+      "狩猎眼之谜",
+      "狩猎眼",
+      "狩獵眼之謎",
+      "The Hunting Eye Mystery"
+    ],
+    "rarity": 4,
+    "identity": "证人"
+  },
+  "the_coin_mystery": {
+    "id": 12031001,
+    "name": "硬币之谜",
+    "aliases": [
+      "硬币之谜",
+      "硬币",
+      "硬幣之謎",
+      "The Coin Mystery"
+    ],
+    "rarity": 3,
+    "identity": "英雄"
+  },
+  "the_bellowing_mystery": {
+    "id": 12031002,
+    "name": "尖啸之谜",
+    "aliases": [
+      "尖啸之谜",
+      "尖啸",
+      "尖嘯之謎",
+      "The Bellowing Mystery"
+    ],
+    "rarity": 3,
+    "identity": "英雄"
+  },
+  "the_unsung_merit_mystery": {
+    "id": 12031003,
+    "name": "功勋之谜",
+    "aliases": [
+      "功勋之谜",
+      "功勋",
+      "功勳之謎",
+      "The Unsung Merit Mystery"
+    ],
+    "rarity": 3,
+    "identity": "英雄"
+  },
+  "the_richness_mystery": {
+    "id": 12032001,
+    "name": "醇厚之谜",
+    "aliases": [
+      "醇厚之谜",
+      "醇厚",
+      "醇厚之謎",
+      "The Richness Mystery"
+    ],
+    "rarity": 3,
+    "identity": "护卫"
+  },
+  "the_pincers_mystery": {
+    "id": 12032002,
+    "name": "螯肢之谜",
+    "aliases": [
+      "螯肢之谜",
+      "螯肢",
+      "螯肢之謎",
+      "The Pincers Mystery"
+    ],
+    "rarity": 3,
+    "identity": "护卫"
+  },
+  "the_sealed_fortune_mystery": {
+    "id": 12032003,
+    "name": "重金之谜",
+    "aliases": [
+      "重金之谜",
+      "重金",
+      "重金之謎",
+      "The Sealed Fortune Mystery"
+    ],
+    "rarity": 3,
+    "identity": "护卫"
+  },
+  "the_aberrant_mystery": {
+    "id": 12033001,
+    "name": "异类之谜",
+    "aliases": [
+      "异类之谜",
+      "异类",
+      "異類之謎",
+      "The Aberrant Mystery"
+    ],
+    "rarity": 3,
+    "identity": "凶手"
+  },
+  "the_furious_speed_mystery": {
+    "id": 12033002,
+    "name": "狂速之谜",
+    "aliases": [
+      "狂速之谜",
+      "狂速",
+      "狂速之謎",
+      "The Furious Speed Mystery"
+    ],
+    "rarity": 3,
+    "identity": "凶手"
+  },
+  "the_tailbreak_mystery": {
+    "id": 12033003,
+    "name": "断尾之谜",
+    "aliases": [
+      "断尾之谜",
+      "断尾",
+      "斷尾之謎",
+      "The Tailbreak Mystery"
+    ],
+    "rarity": 3,
+    "identity": "凶手"
+  },
+  "the_protection_mystery": {
+    "id": 12034001,
+    "name": "守护之谜",
+    "aliases": [
+      "守护之谜",
+      "守护",
+      "守護之謎",
+      "The Protection Mystery"
+    ],
+    "rarity": 3,
+    "identity": "亡者"
+  },
+  "the_soft_songs_mystery": {
+    "id": 12034002,
+    "name": "婉歌之谜",
+    "aliases": [
+      "婉歌之谜",
+      "婉歌",
+      "輓歌之謎",
+      "The Soft Songs Mystery"
+    ],
+    "rarity": 3,
+    "identity": "亡者"
+  },
+  "the_shadowed_cult_mystery": {
+    "id": 12034003,
+    "name": "秘教之谜",
+    "aliases": [
+      "秘教之谜",
+      "秘教",
+      "祕教之謎",
+      "The Shadowed Cult Mystery"
+    ],
+    "rarity": 3,
+    "identity": "亡者"
+  },
+  "the_bullet_mystery": {
+    "id": 12035001,
+    "name": "铅弹之谜",
+    "aliases": [
+      "铅弹之谜",
+      "铅弹",
+      "鉛彈之謎",
+      "The Bullet Mystery"
+    ],
+    "rarity": 3,
+    "identity": "救星"
+  },
+  "the_blade_wind_mystery": {
+    "id": 12035002,
+    "name": "刃风之谜",
+    "aliases": [
+      "刃风之谜",
+      "刃风",
+      "刃風之謎",
+      "The Blade Wind Mystery"
+    ],
+    "rarity": 3,
+    "identity": "救星"
+  },
+  "the_cannon_fire_mystery": {
+    "id": 12035003,
+    "name": "炮声之谜",
+    "aliases": [
+      "炮声之谜",
+      "炮声",
+      "炮聲之謎",
+      "The Cannon Fire Mystery"
+    ],
+    "rarity": 3,
+    "identity": "救星"
+  },
+  "the_fatuity_mystery": {
+    "id": 12036001,
+    "name": "糊涂之谜",
+    "aliases": [
+      "糊涂之谜",
+      "糊涂",
+      "糊塗之謎",
+      "The Fatuity Mystery"
+    ],
+    "rarity": 3,
+    "identity": "证人"
+  },
+  "the_rich_fragrance_mystery": {
+    "id": 12036002,
+    "name": "馥郁之谜",
+    "aliases": [
+      "馥郁之谜",
+      "馥郁",
+      "馥郁之謎",
+      "The Rich Fragrance Mystery"
+    ],
+    "rarity": 3,
+    "identity": "证人"
+  },
+  "the_treasure_casket_mystery": {
+    "id": 12036003,
+    "name": "宝匣之谜",
+    "aliases": [
+      "宝匣之谜",
+      "宝匣",
+      "寶匣之謎",
+      "The Treasure Casket Mystery"
+    ],
+    "rarity": 3,
+    "identity": "证人"
+  }
+}

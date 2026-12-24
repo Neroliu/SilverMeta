@@ -39,6 +39,14 @@ jobs:
             python3 scripts/sync_official_chars.py
           fi
 
+      - name: Run SilverPalaceWiki asset & wiki sync script
+        run: |
+          if [ "${{ inputs.dry_run }}" = "true" ]; then
+            python3 scripts/sync_wiki_assets.py --dry-run
+          else
+            python3 scripts/sync_wiki_assets.py
+          fi
+
       - name: Run guide sync script
         env:
           BILI_COOKIE: ${{ secrets.BILI_COOKIE }}
@@ -58,7 +66,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add char_meta.json char guide sync_state.json
+          git add char_meta.json motive_meta.json char motive wiki guide sync_state.json
           if git diff --cached --quiet; then
             echo "changed=false" >> "$GITHUB_OUTPUT"
             echo "No updates detected."

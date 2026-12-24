@@ -10,10 +10,14 @@
       "女主",
       "Detective",
       "Munin",
-      "Hugin"
+      "Hugin",
+      "霧寧"
     ],
     "official_id": 1,
-    "official_name": "侦探"
+    "official_name": "侦探",
+    "rarity": 5,
+    "element": "重力",
+    "identity": "英雄"
   },
   "cinderella": {
     "name": "厄什栗",
@@ -25,7 +29,10 @@
       "Ashley"
     ],
     "official_id": 5,
-    "official_name": "厄什栗"
+    "official_name": "厄什栗",
+    "rarity": 5,
+    "element": "燃烧",
+    "identity": "凶手"
   },
   "gratia": {
     "name": "库拉蒂",
@@ -34,10 +41,14 @@
       "兔子骑士",
       "格拉蒂亚",
       "Gratia",
-      "库拉蒂·骑士"
+      "库拉蒂·骑士",
+      "庫拉蒂"
     ],
     "official_id": 10,
-    "official_name": "库拉蒂·骑士"
+    "official_name": "库拉蒂·骑士",
+    "rarity": 5,
+    "element": "凝结",
+    "identity": "护卫"
   },
   "rex": {
     "name": "雷可司",
@@ -48,7 +59,10 @@
       "雷可司·督察"
     ],
     "official_id": 11,
-    "official_name": "雷可司·督察"
+    "official_name": "雷可司·督察",
+    "rarity": 5,
+    "element": "电激",
+    "identity": "英雄"
   },
   "morgane": {
     "name": "摩戈",
@@ -59,7 +73,10 @@
       "摩戈·守墓人"
     ],
     "official_id": 16,
-    "official_name": "摩戈·守墓人"
+    "official_name": "摩戈·守墓人",
+    "rarity": 5,
+    "element": "腐化",
+    "identity": "亡者"
   },
   "tinsley": {
     "name": "汀思黎",
@@ -70,7 +87,10 @@
       "汀思黎·优等生"
     ],
     "official_id": 21,
-    "official_name": "汀思黎·优等生"
+    "official_name": "汀思黎·优等生",
+    "rarity": 5,
+    "element": "纯化",
+    "identity": "护卫"
   },
   "cynthia_ii": {
     "name": "馨西亚二世",
@@ -81,20 +101,28 @@
       "馨西亚",
       "辛西亚",
       "Cynthia II",
-      "Cynthia"
+      "Cynthia",
+      "馨西亞二世"
     ],
     "official_id": 6,
-    "official_name": "馨西亚"
+    "official_name": "馨西亚",
+    "rarity": 5,
+    "element": "纯化",
+    "identity": "证人"
   },
   "red_rose": {
     "name": "红蔷薇",
     "aliases": [
       "红蔷薇",
       "Red Rose",
-      "红蔷薇·舞者"
+      "红蔷薇·舞者",
+      "紅薔薇"
     ],
     "official_id": 9,
-    "official_name": "红蔷薇·舞者"
+    "official_name": "红蔷薇·舞者",
+    "rarity": 5,
+    "element": "燃烧",
+    "identity": "救星"
   },
   "alf": {
     "name": "阿芙",
@@ -105,7 +133,10 @@
       "Alf"
     ],
     "official_id": 3,
-    "official_name": "阿芙"
+    "official_name": "阿芙",
+    "rarity": 4,
+    "element": "燃烧",
+    "identity": "英雄"
   },
   "argos": {
     "name": "尔阁",
@@ -113,10 +144,14 @@
       "尔阁",
       "酒保",
       "阿尔戈斯",
-      "Argos"
+      "Argos",
+      "爾閣"
     ],
     "official_id": 4,
-    "official_name": "尔阁"
+    "official_name": "尔阁",
+    "rarity": 4,
+    "element": "凝结",
+    "identity": "证人"
   },
   "cordelia": {
     "name": "考狄莱",
@@ -130,7 +165,10 @@
       "考狄莱·坏学生"
     ],
     "official_id": 17,
-    "official_name": "考狄莱·坏学生"
+    "official_name": "考狄莱·坏学生",
+    "rarity": 4,
+    "element": "燃烧",
+    "identity": "亡者"
   },
   "firtho": {
     "name": "法索",
@@ -141,45 +179,64 @@
       "Firtho"
     ],
     "official_id": 7,
-    "official_name": "法索"
+    "official_name": "法索",
+    "rarity": 4,
+    "element": "辐射",
+    "identity": "护卫"
   },
   "lorin": {
     "name": "劳伦",
     "aliases": [
       "劳伦",
       "罗琳",
-      "Lorin"
+      "Lorin",
+      "勞倫"
     ],
     "official_id": 8,
-    "official_name": "劳伦"
+    "official_name": "劳伦",
+    "rarity": 4,
+    "element": "电激",
+    "identity": "护卫"
   },
   "bentham": {
     "name": "边沁",
     "aliases": [
       "边沁",
       "Bentham",
-      "边沁·秘书"
+      "边沁·秘书",
+      "邊沁"
     ],
     "official_id": 12,
-    "official_name": "边沁·秘书"
+    "official_name": "边沁·秘书",
+    "rarity": 4,
+    "element": "凝结",
+    "identity": "凶手"
   },
   "guke": {
     "name": "古科",
     "aliases": [
       "古科",
-      "古科·学徒"
+      "古科·学徒",
+      "Gucia"
     ],
     "official_id": 15,
-    "official_name": "古科·学徒"
+    "official_name": "古科·学徒",
+    "rarity": 4,
+    "element": "纯化",
+    "identity": "救星"
   },
   "feisi": {
     "name": "菲斯",
     "aliases": [
       "菲斯",
-      "菲斯·招待"
+      "菲斯·招待",
+      "Feys"
     ],
     "official_id": 19,
-    "official_name": "菲斯·招待"
+    "official_name": "菲斯·招待",
+    "rarity": 4,
+    "element": "重力",
+    "identity": "护卫"
   },
   "grimm": {
     "name": "格林",
@@ -189,35 +246,53 @@
       "格林·记者"
     ],
     "official_id": 13,
-    "official_name": "格林·记者"
+    "official_name": "格林·记者",
+    "rarity": 4,
+    "element": "电激",
+    "identity": "证人"
   },
   "gedeng": {
     "name": "咯噔队长",
     "aliases": [
       "咯噔队长",
       "咯噔",
-      "咯噔队长·维修工"
+      "咯噔队长·维修工",
+      "咯噔隊長",
+      "Captain Kaboom"
     ],
     "official_id": 14,
-    "official_name": "咯噔队长·维修工"
+    "official_name": "咯噔队长·维修工",
+    "rarity": 4,
+    "element": "辐射",
+    "identity": "救星"
   },
   "suoshan": {
     "name": "梭闪",
     "aliases": [
       "梭闪",
-      "梭闪·信使"
+      "梭闪·信使",
+      "梭閃",
+      "Susan"
     ],
     "official_id": 18,
-    "official_name": "梭闪·信使"
+    "official_name": "梭闪·信使",
+    "rarity": 4,
+    "element": "重力",
+    "identity": "护卫"
   },
   "lanshe": {
     "name": "蓝舌",
     "aliases": [
       "蓝舌",
-      "蓝舌·军师"
+      "蓝舌·军师",
+      "藍舌",
+      "Skink"
     ],
     "official_id": 20,
-    "official_name": "蓝舌·军师"
+    "official_name": "蓝舌·军师",
+    "rarity": 4,
+    "element": "辐射",
+    "identity": "凶手"
   },
   "official_22": {
     "name": "绊生",

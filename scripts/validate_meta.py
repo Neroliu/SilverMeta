@@ -10,9 +10,13 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 CHAR_META_PATH = ROOT / "char_meta.json"
+MOTIVE_META_PATH = ROOT / "motive_meta.json"
 GUIDE_META_PATH = ROOT / "guide_meta.json"
 GUIDE_DIR = ROOT / "guide"
 AVATAR_DIR = ROOT / "char" / "avatar"
+HEAD_DIR = ROOT / "char" / "head"
+BUST_DIR = ROOT / "char" / "bust"
+MOTIVE_ICON_DIR = ROOT / "motive" / "icon"
 IMAGE_EXTS = {".jpg", ".jpeg", ".png", ".webp"}
 
 
@@ -57,17 +61,40 @@ def main() -> int:
                         f"攻略图命名未命中任何标准角色名或专题名: {file.relative_to(ROOT)} (解析名={stem})"
                     )
 
-    if AVATAR_DIR.is_dir():
-        for file in sorted(AVATAR_DIR.iterdir()):
-            if not file.is_file() or file.name.startswith("."):
-                continue
-            if file.suffix.lower() not in IMAGE_EXTS:
-                warnings.append(f"忽略非图片头像文件: {file.relative_to(ROOT)}")
-                continue
-            if file.stem not in canonical_names:
-                errors.append(
-                    f"角色头像命名未命中任何标准角色名: {file.relative_to(ROOT)} (解析名={file.stem})"
-                )
+    for img_dir, label in (
+        (AVATAR_DIR, "官网角色头像"),
+        (HEAD_DIR, "角色高清方头"),
+        (BUST_DIR, "角色半身卡图"),
+    ):
+        if img_dir.is_dir():
+            for file in sorted(img_dir.iterdir()):
+                if not file.is_file() or file.name.startswith("."):
+                    continue
+                if file.suffix.lower() not in IMAGE_EXTS:
+                    warnings.append(f"忽略非图片文件: {file.relative_to(ROOT)}")
+                    continue
+                if file.stem not in canonical_names:
+                    errors.append(
+                        f"{label}命名未命中任何标准角色名: {file.relative_to(ROOT)} (解析名={file.stem})"
+                    )
+
+    if MOTIVE_META_PATH.is_file():
+        motive_meta = json.loads(MOTIVE_META_PATH.read_text(encoding="utf-8"))
+        motive_names = {
+            str(entry.get("name", "")).strip()
+            for entry in motive_meta.values()
+            if isinstance(entry, dict) and str(entry.get("name", "")).strip()
+        }
+        if MOTIVE_ICON_DIR.is_dir():
+            for file in sorted(MOTIVE_ICON_DIR.iterdir()):
+                if not file.is_file() or file.name.startswith("."):
+                    continue
+                if file.suffix.lower() not in IMAGE_EXTS:
+                    continue
+                if file.stem not in motive_names:
+                    errors.append(
+                        f"动机图标命名未命中 motive_meta.json: {file.relative_to(ROOT)} (解析名={file.stem})"
+                    )
 
     for w in warnings:
         print(f"[WARN] {w}")
